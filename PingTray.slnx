@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="PingTray.Core/PingTray.Core.csproj" />
+  <Project Path="PingTray.Platform/PingTray.Platform.csproj" />
+  <Project Path="PingTray.Presentation/PingTray.Presentation.csproj" />
+  <Project Path="PingTray.App/PingTray.App.csproj" />
+  <Project Path="PingTray.Core.Tests/PingTray.Core.Tests.csproj" />
+  <Project Path="PingTray.Platform.Tests/PingTray.Platform.Tests.csproj" />
+  <Project Path="PingTray.Presentation.Tests/PingTray.Presentation.Tests.csproj" />
+</Solution>

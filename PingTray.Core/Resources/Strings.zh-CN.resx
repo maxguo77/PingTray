@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Checking" xml:space="preserve"><value>检测中…</value></data>
+  <data name="PingHeadline" xml:space="preserve"><value>延迟：{0} 毫秒</value></data>
+  <data name="CaptivePortal" xml:space="preserve"><value>网络认证页面</value></data>
+  <data name="CaptivePortalDetected" xml:space="preserve"><value>检测到网络认证页面</value></data>
+  <data name="NoNetwork" xml:space="preserve"><value>无网络（{0} 秒）</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>不可用</value></data>
+  <data name="Collecting" xml:space="preserve"><value>采集中</value></data>
+  <data name="LatencyValue" xml:space="preserve"><value>{0} 毫秒</value></data>
+  <data name="PingTooltip" xml:space="preserve"><value>延迟：{0} | 丢包：{1}</value></data>
+  <data name="TrendTitle" xml:space="preserve"><value>趋势  {0}</value></data>
+  <data name="StatsTitle" xml:space="preserve"><value>平均 {0}毫秒 | 中位 {1}毫秒 | 最低 {2}毫秒 | 最高 {3}毫秒</value></data>
+  <data name="PacketLossReady" xml:space="preserve"><value>丢包  {0:0.0}% | {1} | {2}/{3}</value></data>
+  <data name="PacketLossCollecting" xml:space="preserve"><value>丢包  采集中 | {0} | {1}/{2}</value></data>
+  <data name="PacketLossModeActive" xml:space="preserve"><value>主动</value></data>
+  <data name="PacketLossModePassive" xml:space="preserve"><value>被动</value></data>
+  <data name="CurrentDnsUnavailable" xml:space="preserve"><value>当前：不可用</value></data>
+  <data name="CurrentDnsSummary" xml:space="preserve"><value>当前：{0}</value></data>
+  <data name="CurrentDnsMore" xml:space="preserve"><value>当前：{0}，另有 {1} 个</value></data>
+  <data name="CustomDnsName" xml:space="preserve"><value>自定义（{0}）</value></data>
+  <data name="SystemDefault" xml:space="preserve"><value>系统默认</value></data>
+  <data name="FailedChangeDnsTitle" xml:space="preserve"><value>更改 DNS 设置失败</value></data>
+  <data name="NoActiveNetworkInterface" xml:space="preserve"><value>未找到活动的网络接口。</value></data>
+  <data name="DnsSettingsUpdated" xml:space="preserve"><value>DNS 设置已更新</value></data>
+  <data name="FailedStartNetsh" xml:space="preserve"><value>无法启动 netsh。</value></data>
+  <data name="NetshExitedCode" xml:space="preserve"><value>netsh 退出，代码为 {0}</value></data>
+  <data name="OperationCancelled" xml:space="preserve"><value>用户已取消操作</value></data>
+  <data name="UnableDetermineExecutablePath" xml:space="preserve"><value>无法确定可执行文件路径。</value></data>
+  <data name="InvalidPingIntervalTitle" xml:space="preserve"><value>Ping 间隔无效</value></data>
+  <data name="InvalidPingIntervalMessage" xml:space="preserve"><value>请输入有限的数字 Ping 间隔。</value></data>
+  <data name="InvalidProbeIntervalTitle" xml:space="preserve"><value>探测间隔无效</value></data>
+  <data name="InvalidProbeIntervalMessage" xml:space="preserve"><value>请输入有限的数字探测间隔。</value></data>
+  <data name="InvalidWarningThresholdTitle" xml:space="preserve"><value>警告阈值无效</value></data>
+  <data name="InvalidWarningThresholdMessage" xml:space="preserve"><value>请输入有限的数字警告阈值。</value></data>
+  <data name="InvalidBadThresholdTitle" xml:space="preserve"><value>严重阈值无效</value></data>
+  <data name="InvalidBadThresholdMessage" xml:space="preserve"><value>请输入有限的数字严重阈值。</value></data>
+  <data name="InvalidTargetHostTitle" xml:space="preserve"><value>目标主机无效</value></data>
+  <data name="InvalidTargetHostMessage" xml:space="preserve"><value>请输入 HTTP 或 HTTPS URL，例如 https://www.google.com</value></data>
+  <data name="InvalidDnsServerTitle" xml:space="preserve"><value>DNS 服务器无效</value></data>
+  <data name="InvalidDnsServerMessage" xml:space="preserve"><value>请输入有效的自定义 DNS 服务器 IP 地址。例如：
+• 1.1.1.1
+• 8.8.8.8 Google
+• 192.168.1.1 Home Router</value></data>
+  <data name="InvalidPacketLossThresholdsTitle" xml:space="preserve"><value>丢包阈值无效</value></data>
+  <data name="InvalidPacketLossThresholdsMessage" xml:space="preserve"><value>严重丢包阈值必须高于警告阈值。</value></data>
+  <data name="PreferencesWindowTitle" xml:space="preserve"><value>PingTray 设置</value></data>
+  <data name="PreferencesHeading" xml:space="preserve"><value>PingTray 设置</value></data>
+  <data name="PingSettings" xml:space="preserve"><value>Ping 设置</value></data>
+  <data name="PingIntervalLabel" xml:space="preserve"><value>Ping 间隔（秒）：</value></data>
+  <data name="TargetHostLabel" xml:space="preserve"><value>目标主机（URL）：</value></data>
+  <data name="HighPingThresholdLabel" xml:space="preserve"><value>高延迟阈值（毫秒）：</value></data>
+  <data name="CustomDnsLabel" xml:space="preserve"><value>自定义 DNS（可选）：</value></data>
+  <data name="PacketLoss" xml:space="preserve"><value>丢包</value></data>
+  <data name="ActiveProbingModeLabel" xml:space="preserve"><value>主动探测模式：</value></data>
+  <data name="PeriodicConcurrentBursts" xml:space="preserve"><value>定期并发探测</value></data>
+  <data name="ActiveProbeIntervalLabel" xml:space="preserve"><value>主动探测间隔（秒）：</value></data>
+  <data name="ActiveBurstSizeLabel" xml:space="preserve"><value>单次主动探测数量：</value></data>
+  <data name="LossWindowSizeLabel" xml:space="preserve"><value>丢包统计窗口：</value></data>
+  <data name="WarningThresholdLabel" xml:space="preserve"><value>警告阈值（%）：</value></data>
+  <data name="BadThresholdLabel" xml:space="preserve"><value>严重阈值（%）：</value></data>
+  <data name="NetworkInterfaces" xml:space="preserve"><value>网络接口</value></data>
+  <data name="ShowNetworkInterfaces" xml:space="preserve"><value>在菜单中显示网络接口</value></data>
+  <data name="DnsManagement" xml:space="preserve"><value>DNS 管理</value></data>
+  <data name="RevertDnsOnOutage" xml:space="preserve"><value>网络不可用时将 DNS 恢复为系统默认</value></data>
+  <data name="RestoreCustomDns" xml:space="preserve"><value>网络恢复后还原自定义 DNS</value></data>
+  <data name="SystemIntegration" xml:space="preserve"><value>系统集成</value></data>
+  <data name="LanguageLabel" xml:space="preserve"><value>语言：</value></data>
+  <data name="LanguageAuto" xml:space="preserve"><value>自动（Windows）</value></data>
+  <data name="LanguageEnglish" xml:space="preserve"><value>English</value></data>
+  <data name="LanguageSimplifiedChinese" xml:space="preserve"><value>简体中文</value></data>
+  <data name="LaunchAtLogin" xml:space="preserve"><value>登录时启动 PingTray</value></data>
+  <data name="SaveSettings" xml:space="preserve"><value>保存设置</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="TrayPreferences" xml:space="preserve"><value>设置…</value></data>
+  <data name="QuitPingTray" xml:space="preserve"><value>退出 PingTray</value></data>
+  <data name="DnsMenu" xml:space="preserve"><value>DNS</value></data>
+</root>

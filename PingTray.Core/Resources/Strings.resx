@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Checking" xml:space="preserve"><value>Checking...</value></data>
+  <data name="PingHeadline" xml:space="preserve"><value>Ping: {0}ms</value></data>
+  <data name="CaptivePortal" xml:space="preserve"><value>Captive Portal</value></data>
+  <data name="CaptivePortalDetected" xml:space="preserve"><value>Captive Portal Detected</value></data>
+  <data name="NoNetwork" xml:space="preserve"><value>No Network ({0}s)</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>Unavailable</value></data>
+  <data name="Collecting" xml:space="preserve"><value>Collecting</value></data>
+  <data name="LatencyValue" xml:space="preserve"><value>{0}ms</value></data>
+  <data name="PingTooltip" xml:space="preserve"><value>Ping: {0} | Loss: {1}</value></data>
+  <data name="TrendTitle" xml:space="preserve"><value>Trend  {0}</value></data>
+  <data name="StatsTitle" xml:space="preserve"><value>avg {0}ms | med {1}ms | min {2}ms | max {3}ms</value></data>
+  <data name="PacketLossReady" xml:space="preserve"><value>Loss  {0:0.0}% | {1} | {2}/{3}</value></data>
+  <data name="PacketLossCollecting" xml:space="preserve"><value>Loss  collecting | {0} | {1}/{2}</value></data>
+  <data name="PacketLossModeActive" xml:space="preserve"><value>Active</value></data>
+  <data name="PacketLossModePassive" xml:space="preserve"><value>Passive</value></data>
+  <data name="CurrentDnsUnavailable" xml:space="preserve"><value>Current: Unavailable</value></data>
+  <data name="CurrentDnsSummary" xml:space="preserve"><value>Current: {0}</value></data>
+  <data name="CurrentDnsMore" xml:space="preserve"><value>Current: {0} +{1} more</value></data>
+  <data name="CustomDnsName" xml:space="preserve"><value>Custom ({0})</value></data>
+  <data name="SystemDefault" xml:space="preserve"><value>System Default</value></data>
+  <data name="FailedChangeDnsTitle" xml:space="preserve"><value>Failed to change DNS settings</value></data>
+  <data name="NoActiveNetworkInterface" xml:space="preserve"><value>No active network interface was found.</value></data>
+  <data name="DnsSettingsUpdated" xml:space="preserve"><value>DNS settings updated</value></data>
+  <data name="FailedStartNetsh" xml:space="preserve"><value>Failed to start netsh.</value></data>
+  <data name="NetshExitedCode" xml:space="preserve"><value>netsh exited with code {0}</value></data>
+  <data name="OperationCancelled" xml:space="preserve"><value>Operation cancelled by user</value></data>
+  <data name="UnableDetermineExecutablePath" xml:space="preserve"><value>Unable to determine executable path.</value></data>
+  <data name="InvalidPingIntervalTitle" xml:space="preserve"><value>Invalid Ping Interval</value></data>
+  <data name="InvalidPingIntervalMessage" xml:space="preserve"><value>Please enter a finite numeric ping interval.</value></data>
+  <data name="InvalidProbeIntervalTitle" xml:space="preserve"><value>Invalid Probe Interval</value></data>
+  <data name="InvalidProbeIntervalMessage" xml:space="preserve"><value>Please enter a finite numeric probe interval.</value></data>
+  <data name="InvalidWarningThresholdTitle" xml:space="preserve"><value>Invalid Warning Threshold</value></data>
+  <data name="InvalidWarningThresholdMessage" xml:space="preserve"><value>Please enter a finite numeric warning threshold.</value></data>
+  <data name="InvalidBadThresholdTitle" xml:space="preserve"><value>Invalid Bad Threshold</value></data>
+  <data name="InvalidBadThresholdMessage" xml:space="preserve"><value>Please enter a finite numeric bad threshold.</value></data>
+  <data name="InvalidTargetHostTitle" xml:space="preserve"><value>Invalid Target Host</value></data>
+  <data name="InvalidTargetHostMessage" xml:space="preserve"><value>Please enter an HTTP or HTTPS URL such as https://www.google.com</value></data>
+  <data name="InvalidDnsServerTitle" xml:space="preserve"><value>Invalid DNS Server</value></data>
+  <data name="InvalidDnsServerMessage" xml:space="preserve"><value>Please enter a valid IP address for the custom DNS server. Examples:
+• 1.1.1.1
+• 8.8.8.8 Google
+• 192.168.1.1 Home Router</value></data>
+  <data name="InvalidPacketLossThresholdsTitle" xml:space="preserve"><value>Invalid Packet Loss Thresholds</value></data>
+  <data name="InvalidPacketLossThresholdsMessage" xml:space="preserve"><value>The bad packet loss threshold must be higher than the warning threshold.</value></data>
+  <data name="PreferencesWindowTitle" xml:space="preserve"><value>PingTray Preferences</value></data>
+  <data name="PreferencesHeading" xml:space="preserve"><value>PingTray Preferences</value></data>
+  <data name="PingSettings" xml:space="preserve"><value>Ping Settings</value></data>
+  <data name="PingIntervalLabel" xml:space="preserve"><value>Ping interval (seconds):</value></data>
+  <data name="TargetHostLabel" xml:space="preserve"><value>Target host (URL):</value></data>
+  <data name="HighPingThresholdLabel" xml:space="preserve"><value>High ping threshold (ms):</value></data>
+  <data name="CustomDnsLabel" xml:space="preserve"><value>Custom DNS (optional):</value></data>
+  <data name="PacketLoss" xml:space="preserve"><value>Packet Loss</value></data>
+  <data name="ActiveProbingModeLabel" xml:space="preserve"><value>Active probing mode:</value></data>
+  <data name="PeriodicConcurrentBursts" xml:space="preserve"><value>Periodic concurrent bursts</value></data>
+  <data name="ActiveProbeIntervalLabel" xml:space="preserve"><value>Active probe interval (s):</value></data>
+  <data name="ActiveBurstSizeLabel" xml:space="preserve"><value>Active burst size:</value></data>
+  <data name="LossWindowSizeLabel" xml:space="preserve"><value>Loss window size:</value></data>
+  <data name="WarningThresholdLabel" xml:space="preserve"><value>Warning threshold (%):</value></data>
+  <data name="BadThresholdLabel" xml:space="preserve"><value>Bad threshold (%):</value></data>
+  <data name="NetworkInterfaces" xml:space="preserve"><value>Network Interfaces</value></data>
+  <data name="ShowNetworkInterfaces" xml:space="preserve"><value>Show network interfaces section in the menu</value></data>
+  <data name="DnsManagement" xml:space="preserve"><value>DNS Management</value></data>
+  <data name="RevertDnsOnOutage" xml:space="preserve"><value>Revert DNS to System Default when network is unreachable</value></data>
+  <data name="RestoreCustomDns" xml:space="preserve"><value>Restore my custom DNS after recovery</value></data>
+  <data name="SystemIntegration" xml:space="preserve"><value>System Integration</value></data>
+  <data name="LanguageLabel" xml:space="preserve"><value>Language:</value></data>
+  <data name="LanguageAuto" xml:space="preserve"><value>Automatic (Windows)</value></data>
+  <data name="LanguageEnglish" xml:space="preserve"><value>English</value></data>
+  <data name="LanguageSimplifiedChinese" xml:space="preserve"><value>简体中文</value></data>
+  <data name="LaunchAtLogin" xml:space="preserve"><value>Launch PingTray at login</value></data>
+  <data name="SaveSettings" xml:space="preserve"><value>Save Settings</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="TrayPreferences" xml:space="preserve"><value>Preferences…</value></data>
+  <data name="QuitPingTray" xml:space="preserve"><value>Quit PingTray</value></data>
+  <data name="DnsMenu" xml:space="preserve"><value>DNS</value></data>
+</root>
