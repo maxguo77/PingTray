@@ -2,13 +2,14 @@
 
 [简体中文](README.zh-CN.md)
 
-PingTray is a native Windows system-tray port inspired by
-[jedisct1/pingbar](https://github.com/jedisct1/pingbar), the original macOS
-PingBar project. Like PingBar, it gives you lightweight network and DNS
-monitoring at a glance: latency, packet loss, active network interfaces, DNS
-resolvers, captive-portal state, and one-click DNS switching from the tray.
+PingTray is a native Windows implementation of
+[jedisct1/pingbar](https://github.com/jedisct1/pingbar). The original PingBar
+project is a lightweight macOS menu-bar network monitoring tool; this project
+brings the same core experience to the Windows tray: real-time latency, packet
+loss, active network interfaces, DNS resolvers, captive-portal state, and
+one-click DNS switching from the tray menu.
 
-## Screenshot
+## Screenshots
 
 <img src="docs/images/tray-menu-zh-CN.png" alt="PingTray tray menu" width="560">
 
@@ -16,17 +17,18 @@ resolvers, captive-portal state, and one-click DNS switching from the tray.
 
 ## Relationship to PingBar
 
-The original project is [jedisct1/pingbar](https://github.com/jedisct1/pingbar).
-That project is a Swift/AppKit macOS menu-bar app. This repository is a Windows
-implementation of the same core idea and user workflow, built with .NET, WPF,
-and Windows networking APIs.
+PingTray's feature design references the original
+[jedisct1/pingbar](https://github.com/jedisct1/pingbar) project. PingBar is a
+Swift/AppKit macOS menu-bar app; this repository targets Windows and uses .NET,
+WPF, and Windows networking APIs to reimplement a similar network monitoring and
+DNS management experience.
 
-This is not the upstream macOS project. For macOS releases, Homebrew
-installation, or Swift-specific issues, use the original PingBar repository.
-For Windows tray behavior, Windows DNS switching, WPF UI, or .NET build issues,
-use this repository.
+This repository is not PingBar's upstream macOS repository. For macOS releases,
+Homebrew installation, and Swift/AppKit issues, use the original PingBar
+repository. For Windows tray behavior, Windows DNS switching, WPF UI, and .NET
+build issues, use this repository.
 
-## What Is Different in This Windows Version
+## Windows Adaptations and Improvements
 
 - Native Windows tray app using WPF and `H.NotifyIcon.Wpf`.
 - .NET 10 solution split into Core, Platform, Presentation, and App projects.
@@ -279,10 +281,11 @@ rewriting the business logic.
 
 ## Acknowledgements and License
 
-PingTray exists because of the original
+PingTray is based on the ideas and feature design of the original
 [jedisct1/pingbar](https://github.com/jedisct1/pingbar) project. The original
-PingBar project is released under the MIT License. Keep the applicable upstream
-license and copyright notices when redistributing code derived from PingBar.
+PingBar project is released under the MIT License. If you redistribute content
+derived from PingBar code, keep the applicable upstream license and copyright
+notices.
 
 ## Mapping from the macOS Original
 
